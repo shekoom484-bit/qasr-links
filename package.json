@@ -1,0 +1,15 @@
+{
+  "name": "qasr-links",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "URL shortener with click analytics: Docker multi-stage image, health checks, graceful shutdown and a CI pipeline.",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node scripts/seed.js",
+    "test": "node --test",
+    "lint": "node --check src/*.js public/app.js"
+  },
+  "dependencies": { "express": "^5.1.0" }
+}
