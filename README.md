@@ -1,3 +1,5 @@
+[![CI](https://github.com/shekoom484-bit/qasr-links/actions/workflows/ci.yml/badge.svg)](https://github.com/shekoom484-bit/qasr-links/actions/workflows/ci.yml)
+
 # Qasr — short links with click analytics (Node.js + Docker)
 
 **English summary:** A URL shortener with real analytics, built with Express 5 and SQLite (`node:sqlite`). Short codes are generated without ambiguous characters, redirects are 302 with `no-store` so clicks are actually counted, every click records its source host, device and bot flag, and the dashboard shows clicks per day, top sources and devices. Ships as a multi-stage Docker image running as a non-root user with a health check and a data volume, plus `docker compose`. 8 tests, an OpenAPI file, and health and readiness endpoints.
